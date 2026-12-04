@@ -1,5 +1,7 @@
 # aurora-alert
 
+> Retired 2026-12-04: the aurora watcher now runs in [lights-hub](https://github.com/m3tzg3r/lights-hub) (lights.home on the k3s cluster), which ported the checks and the pattern. The Pi 4 cron line is commented out.
+
 Turns Govee lights into an aurora pattern when it's worth going outside.
 
 ## How it works
